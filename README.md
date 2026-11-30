@@ -320,6 +320,36 @@ A Facebook login page UI recreation created as a Front-End training task.
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h3 align="center">Task Session 10 – 57357 Hospital</h3>
+
+<p align="center">
+A hospital landing page inspired by 57357 Children's Cancer Hospital, created as part of the <strong>Creativa Front-End Development Program</strong>. It features a navigation bar, hero section, treatment section, image cards, contact form, and newsletter section.
+</p>
+
+<p align="center"><strong>Technologies</strong></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+</p>
+
+<p align="center">
+<a href="https://basmala-amr-7.github.io/57357-Hospital-Landing-Page/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+</a>
+<a href="https://github.com/Basmala-Amr-7/57357-Hospital-Landing-Page">
+<img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top" align="center">
+</td>
+</tr>
 </table>
 
 ---
