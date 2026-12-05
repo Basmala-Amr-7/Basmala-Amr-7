@@ -104,6 +104,7 @@
 </h2>
 
 <table width="100%">
+
 <tr>
 <td width="50%" valign="top" align="center">
 
@@ -131,6 +132,7 @@ An interactive mathematical solver for linear systems of equations, developed as
 </p>
 
 </td>
+
 <td width="50%" valign="top" align="center">
 
 <h3 align="center">Sweet, Savory & Beverages</h3>
@@ -185,6 +187,7 @@ A responsive travel website focusing on page structure, image layouts, sidebars,
 </p>
 
 </td>
+
 <td width="50%" valign="top" align="center">
 
 <h3 align="center">About Me</h3>
@@ -239,6 +242,7 @@ A responsive currency converter featuring currency selection, JavaScript functio
 </p>
 
 </td>
+
 <td width="50%" valign="top" align="center">
 
 <h3 align="center">Clipboard Landing Page</h3>
@@ -292,6 +296,7 @@ A landing page created during my Front-End Development training at <strong>Creat
 </p>
 
 </td>
+
 <td width="50%" valign="top" align="center">
 
 <h3 align="center">Task Session 10 – 57357 Hospital</h3>
@@ -346,19 +351,24 @@ A school clinic website created as <strong>Project 13</strong> in the <strong>Cr
 
 </td>
 </tr>
+
 </table>
 
 ---
 
-<!-- ==================== AI TOOLS ==================== -->
+<!-- ==================== TOOLS & RESOURCES ==================== -->
 
 <h2 align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20DEVELOPMENT%20TOOLS-C65D00?style=for-the-badge" alt="AI and Development Tools">
+  <img src="https://img.shields.io/badge/TOOLS%20%26%20RESOURCES-C65D00?style=for-the-badge" alt="Tools and Resources">
 </h2>
 
 <p align="center">
-I use AI tools to support research, problem-solving, learning, and development.
+A collection of websites and tools I use for learning, coding, designing, development, productivity, and exploring AI technologies.
 </p>
+
+<!-- ==================== AI TOOLS ==================== -->
+
+<h3 align="center">AI & Artificial Intelligence</h3>
 
 <p align="center">
   <a href="https://chatgpt.com/" target="_blank">
@@ -368,36 +378,315 @@ I use AI tools to support research, problem-solving, learning, and development.
     <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge" alt="Claude">
   </a>
   <a href="https://gemini.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge" alt="Gemini">
+    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
   </a>
-  <a href="https://www.deepseek.com/" target="_blank">
+  <a href="https://chat.deepseek.com/" target="_blank">
     <img src="https://img.shields.io/badge/DeepSeek-2874B8?style=for-the-badge" alt="DeepSeek">
-  </a>
-  <a href="https://www.kimi.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Kimi-625BFF?style=for-the-badge" alt="Kimi">
   </a>
   <a href="https://grok.com/" target="_blank">
     <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge" alt="Grok">
   </a>
+  <a href="https://kimi.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Kimi-625BFF?style=for-the-badge" alt="Kimi">
+  </a>
   <a href="https://manus.im/" target="_blank">
     <img src="https://img.shields.io/badge/Manus-6C63FF?style=for-the-badge" alt="Manus">
   </a>
+  <a href="https://www.blackbox.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Blackbox_AI-181717?style=for-the-badge" alt="Blackbox AI">
+  </a>
+  <a href="https://aistudio.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio">
+  </a>
 </p>
 
-<h3 align="center">Other Tools</h3>
+<!-- ==================== AI DESIGN & GENERATION ==================== -->
+
+<h3 align="center">AI Design & Content Generation</h3>
 
 <p align="center">
+  <a href="https://www.midjourney.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Midjourney-000000?style=for-the-badge" alt="Midjourney">
+  </a>
+  <a href="https://leonardo.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Leonardo.Ai-6C63FF?style=for-the-badge" alt="Leonardo AI">
+  </a>
+  <a href="https://klingai.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Kling_AI-181717?style=for-the-badge" alt="Kling AI">
+  </a>
+  <a href="https://higgsfield.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Higgsfield_AI-181717?style=for-the-badge" alt="Higgsfield AI">
+  </a>
+  <a href="https://www.kapwing.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Kapwing-635BFF?style=for-the-badge" alt="Kapwing">
+  </a>
+</p>
+
+<!-- ==================== AI BUILDERS & NO CODE ==================== -->
+
+<h3 align="center">AI Website Builders & No-Code Platforms</h3>
+
+<p align="center">
+  <a href="https://bolt.new/" target="_blank">
+    <img src="https://img.shields.io/badge/Bolt.new-000000?style=for-the-badge" alt="Bolt">
+  </a>
+  <a href="https://lovable.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge" alt="Lovable">
+  </a>
+  <a href="https://v0.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/v0_by_Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="V0">
+  </a>
+  <a href="https://base44.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Base44-2874B8?style=for-the-badge" alt="Base44">
+  </a>
+  <a href="https://bubble.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Bubble-1C1C1C?style=for-the-badge" alt="Bubble">
+  </a>
+  <a href="https://idx.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Firebase_Studio-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Studio">
+  </a>
+</p>
+
+<!-- ==================== CODING & LEARNING ==================== -->
+
+<h3 align="center">Coding Practice & Learning</h3>
+
+<p align="center">
+  <a href="https://leetcode.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+  </a>
+  <a href="https://www.freecodecamp.org/" target="_blank">
+    <img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" alt="freeCodeCamp">
+  </a>
+  <a href="https://www.w3schools.com/" target="_blank">
+    <img src="https://img.shields.io/badge/W3Schools-04AA6D?style=for-the-badge&logo=w3schools&logoColor=white" alt="W3Schools">
+  </a>
+  <a href="https://developer.mozilla.org/" target="_blank">
+    <img src="https://img.shields.io/badge/MDN_Web_Docs-000000?style=for-the-badge&logo=mdnwebdocs&logoColor=white" alt="MDN">
+  </a>
+  <a href="https://javascript.info/" target="_blank">
+    <img src="https://img.shields.io/badge/JavaScript.info-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Info">
+  </a>
+  <a href="https://www.codingame.com/" target="_blank">
+    <img src="https://img.shields.io/badge/CodinGame-F2BB13?style=for-the-badge" alt="CodinGame">
+  </a>
+  <a href="https://www.codewars.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="Codewars">
+  </a>
+  <a href="https://maharatech.gov.eg/" target="_blank">
+    <img src="https://img.shields.io/badge/MaharaTech-2874B8?style=for-the-badge" alt="MaharaTech">
+  </a>
+  <a href="https://academy.hsoub.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Hsoub_Academy-1E73BE?style=for-the-badge" alt="Hsoub Academy">
+  </a>
+  <a href="https://www.coursera.org/" target="_blank">
+    <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera">
+  </a>
+  <a href="https://scholar.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar">
+  </a>
+  <a href="https://thinqi.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Thinqi-2874B8?style=for-the-badge" alt="Thinqi">
+  </a>
+  <a href="https://www.nti.sci.eg/" target="_blank">
+    <img src="https://img.shields.io/badge/NTI-1565C0?style=for-the-badge" alt="National Telecommunication Institute">
+  </a>
+  <a href="https://myu.mans.edu.eg/" target="_blank">
+    <img src="https://img.shields.io/badge/MyU_Mansoura-0F7B65?style=for-the-badge" alt="MyU Mansoura">
+  </a>
+  <a href="https://creativa.gov.eg/" target="_blank">
+    <img src="https://img.shields.io/badge/Creativa-2874B8?style=for-the-badge" alt="Creativa">
+  </a>
+  <a href="https://itidagigs.com/" target="_blank">
+    <img src="https://img.shields.io/badge/ITIDA_Gigs-C65D00?style=for-the-badge" alt="ITIDA Gigs">
+  </a>
+</p>
+
+<!-- ==================== WEB DEVELOPMENT ==================== -->
+
+<h3 align="center">Web Development & Online Editors</h3>
+
+<p align="center">
+  <a href="https://replit.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit">
+  </a>
+  <a href="https://stackblitz.com/" target="_blank">
+    <img src="https://img.shields.io/badge/StackBlitz-1269D3?style=for-the-badge" alt="StackBlitz">
+  </a>
+  <a href="https://jsfiddle.net/" target="_blank">
+    <img src="https://img.shields.io/badge/JSFiddle-0084FF?style=for-the-badge&logo=jsfiddle&logoColor=white" alt="JSFiddle">
+  </a>
+  <a href="https://codepen.io/" target="_blank">
+    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen">
+  </a>
+  <a href="https://vercel.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  </a>
+  <a href="https://www.docker.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  </a>
+  <a href="https://www.postman.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+  </a>
+  <a href="https://swagger.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger">
+  </a>
+  <a href="https://www.dbeaver.io/" target="_blank">
+    <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge" alt="DBeaver">
+  </a>
+  <a href="https://redis.io/insight/" target="_blank">
+    <img src="https://img.shields.io/badge/Redis_Insight-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis Insight">
+  </a>
+  <a href="https://www.awwwards.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Awwwards-000000?style=for-the-badge&logo=awwwards&logoColor=white" alt="Awwwards">
+  </a>
+</p>
+
+<!-- ==================== API & TESTING ==================== -->
+
+<h3 align="center">APIs, Testing & Developer Utilities</h3>
+
+<p align="center">
+  <a href="https://restcountries.com/" target="_blank">
+    <img src="https://img.shields.io/badge/REST_Countries_API-2874B8?style=for-the-badge" alt="REST Countries API">
+  </a>
+  <a href="https://jsonplaceholder.typicode.com/" target="_blank">
+    <img src="https://img.shields.io/badge/JSONPlaceholder-323330?style=for-the-badge&logo=json&logoColor=white" alt="JSONPlaceholder">
+  </a>
+  <a href="https://regex101.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Regex101-1E1E1E?style=for-the-badge" alt="Regex101">
+  </a>
+  <a href="https://caniuse.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Can_I_use-28A745?style=for-the-badge" alt="Can I use">
+  </a>
+  <a href="https://ocr.space/" target="_blank">
+    <img src="https://img.shields.io/badge/OCR.space-2874B8?style=for-the-badge" alt="OCR.space">
+  </a>
+</p>
+
+<!-- ==================== CSS & DESIGN TOOLS ==================== -->
+
+<h3 align="center">CSS Generators, Design & UI Resources</h3>
+
+<p align="center">
+  <a href="https://www.cssportal.com/css-accordion-generator/" target="_blank">
+    <img src="https://img.shields.io/badge/CSS_Accordion_Generator-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Accordion Generator">
+  </a>
+  <a href="https://css-loaders.com/classic/" target="_blank">
+    <img src="https://img.shields.io/badge/CSS_Loaders-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Loaders">
+  </a>
+  <a href="https://animista.net/" target="_blank">
+    <img src="https://img.shields.io/badge/Animista-2874B8?style=for-the-badge" alt="Animista">
+  </a>
   <a href="https://www.figma.com/" target="_blank">
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+  </a>
+  <a href="https://dribbble.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble">
+  </a>
+  <a href="https://coolors.co/" target="_blank">
+    <img src="https://img.shields.io/badge/Coolors-0066FF?style=for-the-badge" alt="Coolors">
+  </a>
+  <a href="https://fonts.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white" alt="Google Fonts">
+  </a>
+  <a href="https://lucide.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Lucide_Icons-F56565?style=for-the-badge" alt="Lucide Icons">
+  </a>
+  <a href="https://www.svgrepo.com/" target="_blank">
+    <img src="https://img.shields.io/badge/SVG_Repo-FFB13B?style=for-the-badge" alt="SVG Repo">
+  </a>
+  <a href="https://www.unsplash.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&logo=unsplash&logoColor=white" alt="Unsplash">
+  </a>
+  <a href="https://www.pexels.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Pexels-05A081?style=for-the-badge&logo=pexels&logoColor=white" alt="Pexels">
+  </a>
+  <a href="https://www.pinterest.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest">
+  </a>
+</p>
+
+<!-- ==================== PRESENTATION TOOLS ==================== -->
+
+<h3 align="center">Presentations & Visual Content</h3>
+
+<p align="center">
+  <a href="https://gamma.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Gamma-6C63FF?style=for-the-badge" alt="Gamma">
+  </a>
+  <a href="https://www.presentations.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Presentations.AI-2874B8?style=for-the-badge" alt="Presentations AI">
+  </a>
+  <a href="https://slidesgo.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Slidesgo-FF6F61?style=for-the-badge" alt="Slidesgo">
+  </a>
+</p>
+
+<!-- ==================== PRODUCTIVITY ==================== -->
+
+<h3 align="center">Productivity & Communication</h3>
+
+<p align="center">
+  <a href="https://drive.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive">
+  </a>
+  <a href="https://mail.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
   <a href="https://www.notion.so/" target="_blank">
     <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
   </a>
-  <a href="https://gamma.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Gamma-6C63FF?style=for-the-badge" alt="Gamma">
+  <a href="https://translate.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Translate-4285F4?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Google Translate">
   </a>
-  <a href="https://vercel.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <a href="https://web.airdroid.com/" target="_blank">
+    <img src="https://img.shields.io/badge/AirDroid-00C2FF?style=for-the-badge" alt="AirDroid Web">
+  </a>
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.facebook.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+  </a>
+</p>
+
+<!-- ==================== RESUME & CAREER ==================== -->
+
+<h3 align="center">Career & Resume Tools</h3>
+
+<p align="center">
+  <a href="https://enhancv.com/resources/resume-checker/" target="_blank">
+    <img src="https://img.shields.io/badge/Enhancv_Resume_Checker-2874B8?style=for-the-badge" alt="Enhancv Resume Checker">
+  </a>
+</p>
+
+<!-- ==================== TRANSCRIPTION & NOTES ==================== -->
+
+<h3 align="center">AI Notes, Transcription & Summarization</h3>
+
+<p align="center">
+  <a href="https://otter.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Otter.ai-2874B8?style=for-the-badge" alt="Otter AI">
+  </a>
+  <a href="https://youtubetranscript.com/" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube_Transcript-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Transcript">
+  </a>
+  <a href="https://notegpt.io/youtube-transcript-generator" target="_blank">
+    <img src="https://img.shields.io/badge/NoteGPT-2874B8?style=for-the-badge" alt="NoteGPT">
+  </a>
+  <a href="https://nota.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Nota_AI-6C63FF?style=for-the-badge" alt="Nota AI">
+  </a>
+</p>
+
+<!-- ==================== AUTOMATION & MONITORING ==================== -->
+
+<h3 align="center">Automation & Monitoring</h3>
+
+<p align="center">
+  <a href="https://www.tinyfish.io/" target="_blank">
+    <img src="https://img.shields.io/badge/TinyFish-2874B8?style=for-the-badge" alt="TinyFish">
   </a>
 </p>
 
