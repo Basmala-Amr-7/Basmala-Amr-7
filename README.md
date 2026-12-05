@@ -1,4 +1,3 @@
-
 <!-- ==================== HERO ==================== -->
 
 <p align="center">
@@ -313,6 +312,34 @@ A hospital landing page inspired by 57357 Children's Cancer Hospital, created as
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/57357-Hospital-Landing-Page">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+  </a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h3 align="center">Task Session 13 – Madrasty School Clinic</h3>
+
+<p align="center">
+A school clinic website created as <strong>Project 13</strong> in the <strong>Creativa Front-End Development Program</strong>. It presents school clinic services, healthcare information, doctors, and school contact details through a structured landing page.
+</p>
+
+<p align="center"><strong>Technologies</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+</p>
+
+<p align="center">
+  <a href="https://madrasty-school-clinic.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+  </a>
+  <a href="https://github.com/Basmala-Amr-7/Madrasty-School-Clinic">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
   </a>
 </p>
