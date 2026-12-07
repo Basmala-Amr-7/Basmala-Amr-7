@@ -1,18 +1,18 @@
 <!-- ==================== HERO ==================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1565C0,100:C65D00&height=220&section=header&text=Basmala%20Amr&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Computer%20Science%20Student%20%7C%20Front-End%20Developer&descAlignY=62&descSize=18" width="100%" alt="Basmala Amr Header">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:000000,50:1565C0,100:C65D00&amp;height=220&amp;section=header&amp;text=Basmala%20Amr&amp;fontSize=55&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=Computer%20Science%20Student%20%7C%20Front-End%20Developer&amp;descAlignY=62&amp;descSize=18" width="100%" alt="Basmala Amr Header">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=2874B8&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Basmala;Computer+Science+Student;Front-End+Developer;I+Love+Building+Web+Experiences;Learning+Something+New+Every+Day" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=2874B8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Hello%2C+I'm+Basmala;Computer+Science+Student;Front-End+Developer;I+Love+Building+Web+Experiences;Learning+Something+New+Every+Day" alt="Typing SVG">
 </p>
 
 <p align="center">
   <a href="https://github.com/Basmala-Amr-7">
-    <img src="https://img.shields.io/github/followers/Basmala-Amr-7?style=for-the-badge&logo=github&label=Followers&color=2874B8" alt="GitHub Followers">
+    <img src="https://img.shields.io/github/followers/Basmala-Amr-7?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=2874B8" alt="GitHub Followers">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Basmala-Amr-7&style=for-the-badge&color=C65D00&label=PROFILE+VIEWS" alt="Profile Views">
+  <img src="https://komarev.com/ghpvc/?username=Basmala-Amr-7&amp;style=for-the-badge&amp;color=C65D00&amp;label=PROFILE+VIEWS" alt="Profile Views">
 </p>
 
 ---
@@ -60,12 +60,12 @@
 <h3 align="center">Front-End Development</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React">
 </p>
 
 <h3 align="center">JavaScript & Web Concepts</h3>
@@ -74,25 +74,25 @@
   <img src="https://img.shields.io/badge/DOM-FF8C00?style=for-the-badge" alt="DOM">
   <img src="https://img.shields.io/badge/BOM-2874B8?style=for-the-badge" alt="BOM">
   <img src="https://img.shields.io/badge/AJAX-FF8C00?style=for-the-badge" alt="AJAX">
-  <img src="https://img.shields.io/badge/JSON-2874B8?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+  <img src="https://img.shields.io/badge/JSON-2874B8?style=for-the-badge&amp;logo=json&amp;logoColor=white" alt="JSON">
   <img src="https://img.shields.io/badge/APIs-FF8C00?style=for-the-badge" alt="APIs">
 </p>
 
 <h3 align="center">React Ecosystem</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router">
-  <img src="https://img.shields.io/badge/React_Hooks-2874B8?style=for-the-badge&logo=react&logoColor=white" alt="React Hooks">
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=white" alt="React Router">
+  <img src="https://img.shields.io/badge/React_Hooks-2874B8?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React Hooks">
   <img src="https://img.shields.io/badge/React_Cart-2874B8?style=for-the-badge" alt="React Cart">
 </p>
 
 <h3 align="center">Tools & Version Control</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel">
 </p>
 
 ---
@@ -104,22 +104,21 @@
 </h2>
 
 <table width="100%">
-
 <tr>
 <td width="50%" valign="top" align="center">
 
 <h3 align="center">Gaussian | Gauss-Jordan</h3>
 
 <p align="center">
-An interactive mathematical solver for linear systems of equations, developed as a university assignment for the <strong>Linear Algebra</strong> course.
+  An interactive mathematical solver for linear systems of equations, developed as a university assignment for the <strong>Linear Algebra</strong> course.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
 </p>
 
 <p align="center">
@@ -127,7 +126,7 @@ An interactive mathematical solver for linear systems of equations, developed as
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Gaussian-Gauss-Jordan">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -138,15 +137,15 @@ An interactive mathematical solver for linear systems of equations, developed as
 <h3 align="center">Sweet, Savory & Beverages</h3>
 
 <p align="center">
-An interactive recipe website featuring food categories, login functionality, and theme styling.
+  An interactive recipe website featuring food categories, login functionality, and theme styling.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
 </p>
 
 <p align="center">
@@ -154,7 +153,7 @@ An interactive recipe website featuring food categories, login functionality, an
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Sweet-Savory-Beverages">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -167,14 +166,14 @@ An interactive recipe website featuring food categories, login functionality, an
 <h3 align="center">Share Your Travels</h3>
 
 <p align="center">
-A responsive travel website focusing on page structure, image layouts, sidebars, and visual organization.
+  A responsive travel website focusing on page structure, image layouts, sidebars, and visual organization.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
 </p>
 
 <p align="center">
@@ -182,7 +181,7 @@ A responsive travel website focusing on page structure, image layouts, sidebars,
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Share-Your-Travels">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -193,14 +192,14 @@ A responsive travel website focusing on page structure, image layouts, sidebars,
 <h3 align="center">About Me</h3>
 
 <p align="center">
-A personal profile website introducing my background, interests, and journey as a Front-End Developer.
+  A personal profile website introducing my background, interests, and journey as a Front-End Developer.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
 </p>
 
 <p align="center">
@@ -208,7 +207,7 @@ A personal profile website introducing my background, interests, and journey as 
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/About-Me">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -221,15 +220,15 @@ A personal profile website introducing my background, interests, and journey as 
 <h3 align="center">Currency Converter</h3>
 
 <p align="center">
-A responsive currency converter featuring currency selection, JavaScript functionality, and an animated background.
+  A responsive currency converter featuring currency selection, JavaScript functionality, and an animated background.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
 </p>
 
 <p align="center">
@@ -237,7 +236,7 @@ A responsive currency converter featuring currency selection, JavaScript functio
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Currency-Converter">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -248,14 +247,14 @@ A responsive currency converter featuring currency selection, JavaScript functio
 <h3 align="center">Clipboard Landing Page</h3>
 
 <p align="center">
-A responsive landing page recreated from a modern design challenge, focusing on layout, styling, and responsive design.
+  A responsive landing page recreated from a modern design challenge, focusing on layout, styling, and responsive design.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
 </p>
 
 <p align="center">
@@ -263,7 +262,7 @@ A responsive landing page recreated from a modern design challenge, focusing on 
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Clipboard-Landing-Page">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -276,14 +275,14 @@ A responsive landing page recreated from a modern design challenge, focusing on 
 <h3 align="center">Task Session 8 – Landing Page</h3>
 
 <p align="center">
-A landing page created during my Front-End Development training at <strong>Creativa</strong>, featuring a navigation bar, hero section, call-to-action links, and an image gallery.
+  A landing page created during my Front-End Development training at <strong>Creativa</strong>, featuring a navigation bar, hero section, call-to-action links, and an image gallery.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
 </p>
 
 <p align="center">
@@ -291,7 +290,7 @@ A landing page created during my Front-End Development training at <strong>Creat
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/task_session_8">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -302,14 +301,14 @@ A landing page created during my Front-End Development training at <strong>Creat
 <h3 align="center">Task Session 10 – 57357 Hospital</h3>
 
 <p align="center">
-A hospital landing page inspired by 57357 Children's Cancer Hospital, created as part of the <strong>Creativa Front-End Development Program</strong>. It features a navigation bar, hero section, treatment section, image cards, contact form, and newsletter section.
+  A hospital landing page inspired by 57357 Children's Cancer Hospital, created as part of the <strong>Creativa Front-End Development Program</strong>. It features a navigation bar, hero section, treatment section, image cards, contact form, and newsletter section.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
 </p>
 
 <p align="center">
@@ -317,7 +316,7 @@ A hospital landing page inspired by 57357 Children's Cancer Hospital, created as
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/57357-Hospital-Landing-Page">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
@@ -330,14 +329,14 @@ A hospital landing page inspired by 57357 Children's Cancer Hospital, created as
 <h3 align="center">Task Session 13 – Madrasty School Clinic</h3>
 
 <p align="center">
-A school clinic website created as <strong>Project 13</strong> in the <strong>Creativa Front-End Development Program</strong>. It presents school clinic services, healthcare information, doctors, and school contact details through a structured landing page.
+  A school clinic website created as <strong>Project 13</strong> in the <strong>Creativa Front-End Development Program</strong>. It presents school clinic services, healthcare information, doctors, and school contact details through a structured landing page.
 </p>
 
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
 </p>
 
 <p align="center">
@@ -345,13 +344,12 @@ A school clinic website created as <strong>Project 13</strong> in the <strong>Cr
     <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Madrasty-School-Clinic">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
   </a>
 </p>
 
 </td>
 </tr>
-
 </table>
 
 ---
@@ -363,7 +361,7 @@ A school clinic website created as <strong>Project 13</strong> in the <strong>Cr
 </h2>
 
 <p align="center">
-A collection of websites and tools I use for learning, coding, designing, development, productivity, and exploring AI technologies.
+  A collection of websites and tools I use for learning, coding, designing, development, productivity, and exploring AI technologies.
 </p>
 
 <!-- ==================== AI TOOLS ==================== -->
@@ -372,13 +370,13 @@ A collection of websites and tools I use for learning, coding, designing, develo
 
 <p align="center">
   <a href="https://chatgpt.com/" target="_blank">
-    <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+    <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="ChatGPT">
   </a>
   <a href="https://claude.ai/" target="_blank">
     <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge" alt="Claude">
   </a>
   <a href="https://gemini.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini">
   </a>
   <a href="https://chat.deepseek.com/" target="_blank">
     <img src="https://img.shields.io/badge/DeepSeek-2874B8?style=for-the-badge" alt="DeepSeek">
@@ -396,7 +394,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Blackbox_AI-181717?style=for-the-badge" alt="Blackbox AI">
   </a>
   <a href="https://aistudio.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio">
+    <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Google AI Studio">
   </a>
 </p>
 
@@ -434,7 +432,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge" alt="Lovable">
   </a>
   <a href="https://v0.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/v0_by_Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="V0">
+    <img src="https://img.shields.io/badge/v0_by_Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="V0">
   </a>
   <a href="https://base44.com/" target="_blank">
     <img src="https://img.shields.io/badge/Base44-2874B8?style=for-the-badge" alt="Base44">
@@ -443,7 +441,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Bubble-1C1C1C?style=for-the-badge" alt="Bubble">
   </a>
   <a href="https://idx.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Firebase_Studio-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Studio">
+    <img src="https://img.shields.io/badge/Firebase_Studio-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=black" alt="Firebase Studio">
   </a>
 </p>
 
@@ -453,25 +451,25 @@ A collection of websites and tools I use for learning, coding, designing, develo
 
 <p align="center">
   <a href="https://leetcode.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode">
   </a>
   <a href="https://www.freecodecamp.org/" target="_blank">
-    <img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" alt="freeCodeCamp">
+    <img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&amp;logo=freecodecamp&amp;logoColor=white" alt="freeCodeCamp">
   </a>
   <a href="https://www.w3schools.com/" target="_blank">
-    <img src="https://img.shields.io/badge/W3Schools-04AA6D?style=for-the-badge&logo=w3schools&logoColor=white" alt="W3Schools">
+    <img src="https://img.shields.io/badge/W3Schools-04AA6D?style=for-the-badge&amp;logo=w3schools&amp;logoColor=white" alt="W3Schools">
   </a>
   <a href="https://developer.mozilla.org/" target="_blank">
-    <img src="https://img.shields.io/badge/MDN_Web_Docs-000000?style=for-the-badge&logo=mdnwebdocs&logoColor=white" alt="MDN">
+    <img src="https://img.shields.io/badge/MDN_Web_Docs-000000?style=for-the-badge&amp;logo=mdnwebdocs&amp;logoColor=white" alt="MDN">
   </a>
   <a href="https://javascript.info/" target="_blank">
-    <img src="https://img.shields.io/badge/JavaScript.info-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Info">
+    <img src="https://img.shields.io/badge/JavaScript.info-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript Info">
   </a>
   <a href="https://www.codingame.com/" target="_blank">
     <img src="https://img.shields.io/badge/CodinGame-F2BB13?style=for-the-badge" alt="CodinGame">
   </a>
   <a href="https://www.codewars.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="Codewars">
+    <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&amp;logo=codewars&amp;logoColor=white" alt="Codewars">
   </a>
   <a href="https://maharatech.gov.eg/" target="_blank">
     <img src="https://img.shields.io/badge/MaharaTech-2874B8?style=for-the-badge" alt="MaharaTech">
@@ -480,10 +478,10 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Hsoub_Academy-1E73BE?style=for-the-badge" alt="Hsoub Academy">
   </a>
   <a href="https://www.coursera.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera">
+    <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&amp;logo=coursera&amp;logoColor=white" alt="Coursera">
   </a>
   <a href="https://scholar.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar">
   </a>
   <a href="https://thinqi.com/" target="_blank">
     <img src="https://img.shields.io/badge/Thinqi-2874B8?style=for-the-badge" alt="Thinqi">
@@ -508,37 +506,37 @@ A collection of websites and tools I use for learning, coding, designing, develo
 
 <p align="center">
   <a href="https://replit.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit">
+    <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&amp;logo=replit&amp;logoColor=white" alt="Replit">
   </a>
   <a href="https://stackblitz.com/" target="_blank">
     <img src="https://img.shields.io/badge/StackBlitz-1269D3?style=for-the-badge" alt="StackBlitz">
   </a>
   <a href="https://jsfiddle.net/" target="_blank">
-    <img src="https://img.shields.io/badge/JSFiddle-0084FF?style=for-the-badge&logo=jsfiddle&logoColor=white" alt="JSFiddle">
+    <img src="https://img.shields.io/badge/JSFiddle-0084FF?style=for-the-badge&amp;logo=jsfiddle&amp;logoColor=white" alt="JSFiddle">
   </a>
   <a href="https://codepen.io/" target="_blank">
-    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen">
+    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&amp;logo=codepen&amp;logoColor=white" alt="CodePen">
   </a>
   <a href="https://vercel.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel">
   </a>
   <a href="https://www.docker.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
   </a>
   <a href="https://www.postman.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman">
   </a>
   <a href="https://swagger.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger">
+    <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&amp;logo=swagger&amp;logoColor=black" alt="Swagger">
   </a>
   <a href="https://www.dbeaver.io/" target="_blank">
     <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge" alt="DBeaver">
   </a>
   <a href="https://redis.io/insight/" target="_blank">
-    <img src="https://img.shields.io/badge/Redis_Insight-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis Insight">
+    <img src="https://img.shields.io/badge/Redis_Insight-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis Insight">
   </a>
   <a href="https://www.awwwards.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Awwwards-000000?style=for-the-badge&logo=awwwards&logoColor=white" alt="Awwwards">
+    <img src="https://img.shields.io/badge/Awwwards-000000?style=for-the-badge&amp;logo=awwwards&amp;logoColor=white" alt="Awwwards">
   </a>
 </p>
 
@@ -551,7 +549,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/REST_Countries_API-2874B8?style=for-the-badge" alt="REST Countries API">
   </a>
   <a href="https://jsonplaceholder.typicode.com/" target="_blank">
-    <img src="https://img.shields.io/badge/JSONPlaceholder-323330?style=for-the-badge&logo=json&logoColor=white" alt="JSONPlaceholder">
+    <img src="https://img.shields.io/badge/JSONPlaceholder-323330?style=for-the-badge&amp;logo=json&amp;logoColor=white" alt="JSONPlaceholder">
   </a>
   <a href="https://regex101.com/" target="_blank">
     <img src="https://img.shields.io/badge/Regex101-1E1E1E?style=for-the-badge" alt="Regex101">
@@ -570,25 +568,25 @@ A collection of websites and tools I use for learning, coding, designing, develo
 
 <p align="center">
   <a href="https://www.cssportal.com/css-accordion-generator/" target="_blank">
-    <img src="https://img.shields.io/badge/CSS_Accordion_Generator-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Accordion Generator">
+    <img src="https://img.shields.io/badge/CSS_Accordion_Generator-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS Accordion Generator">
   </a>
   <a href="https://css-loaders.com/classic/" target="_blank">
-    <img src="https://img.shields.io/badge/CSS_Loaders-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Loaders">
+    <img src="https://img.shields.io/badge/CSS_Loaders-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS Loaders">
   </a>
   <a href="https://animista.net/" target="_blank">
     <img src="https://img.shields.io/badge/Animista-2874B8?style=for-the-badge" alt="Animista">
   </a>
   <a href="https://www.figma.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma">
   </a>
   <a href="https://dribbble.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble">
+    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&amp;logo=dribbble&amp;logoColor=white" alt="Dribbble">
   </a>
   <a href="https://coolors.co/" target="_blank">
     <img src="https://img.shields.io/badge/Coolors-0066FF?style=for-the-badge" alt="Coolors">
   </a>
   <a href="https://fonts.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white" alt="Google Fonts">
+    <img src="https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&amp;logo=googlefonts&amp;logoColor=white" alt="Google Fonts">
   </a>
   <a href="https://lucide.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Lucide_Icons-F56565?style=for-the-badge" alt="Lucide Icons">
@@ -597,13 +595,13 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/SVG_Repo-FFB13B?style=for-the-badge" alt="SVG Repo">
   </a>
   <a href="https://www.unsplash.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&logo=unsplash&logoColor=white" alt="Unsplash">
+    <img src="https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&amp;logo=unsplash&amp;logoColor=white" alt="Unsplash">
   </a>
   <a href="https://www.pexels.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Pexels-05A081?style=for-the-badge&logo=pexels&logoColor=white" alt="Pexels">
+    <img src="https://img.shields.io/badge/Pexels-05A081?style=for-the-badge&amp;logo=pexels&amp;logoColor=white" alt="Pexels">
   </a>
   <a href="https://www.pinterest.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest">
+    <img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&amp;logo=pinterest&amp;logoColor=white" alt="Pinterest">
   </a>
 </p>
 
@@ -629,25 +627,25 @@ A collection of websites and tools I use for learning, coding, designing, develo
 
 <p align="center">
   <a href="https://drive.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive">
+    <img src="https://img.shields.io/badge/Google_Drive-4285F4?style=for-the-badge&amp;logo=googledrive&amp;logoColor=white" alt="Google Drive">
   </a>
   <a href="https://mail.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail">
   </a>
   <a href="https://www.notion.so/" target="_blank">
-    <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
+    <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&amp;logo=notion&amp;logoColor=white" alt="Notion">
   </a>
   <a href="https://translate.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Translate-4285F4?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Google Translate">
+    <img src="https://img.shields.io/badge/Google_Translate-4285F4?style=for-the-badge&amp;logo=googletranslate&amp;logoColor=white" alt="Google Translate">
   </a>
   <a href="https://web.airdroid.com/" target="_blank">
     <img src="https://img.shields.io/badge/AirDroid-00C2FF?style=for-the-badge" alt="AirDroid Web">
   </a>
   <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://www.facebook.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook">
   </a>
 </p>
 
@@ -670,7 +668,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Otter.ai-2874B8?style=for-the-badge" alt="Otter AI">
   </a>
   <a href="https://youtubetranscript.com/" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube_Transcript-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Transcript">
+    <img src="https://img.shields.io/badge/YouTube_Transcript-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube Transcript">
   </a>
   <a href="https://notegpt.io/youtube-transcript-generator" target="_blank">
     <img src="https://img.shields.io/badge/NoteGPT-2874B8?style=for-the-badge" alt="NoteGPT">
@@ -699,7 +697,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
 </h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Basmala-Amr-7&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats">
+  <img src="https://streak-stats.demolab.com?user=Basmala-Amr-7&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak Stats">
 </p>
 
 ---
@@ -723,11 +721,11 @@ A collection of websites and tools I use for learning, coding, designing, develo
   →
   <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square" alt="Tailwind CSS">
   →
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=2874B8&center=true&vCenter=true&width=600&lines=Learning+by+Building;Turning+Ideas+into+Projects;Growing+One+Project+at+a+Time" alt="Learning by Building">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2500&amp;pause=1000&amp;color=2874B8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Learning+by+Building;Turning+Ideas+into+Projects;Growing+One+Project+at+a+Time" alt="Learning by Building">
 </p>
 
 ---
@@ -765,19 +763,19 @@ A collection of websites and tools I use for learning, coding, designing, develo
 
 <p align="center">
   <a href="https://github.com/Basmala-Amr-7" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/basmala-amr-76aa8a37a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://www.facebook.com/profile.php?id=61572581675253" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook">
   </a>
   <a href="https://wa.me/201093086850" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp">
   </a>
   <a href="https://t.me/b_25_7_2007" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram">
   </a>
 </p>
 
@@ -792,5 +790,5 @@ A collection of websites and tools I use for learning, coding, designing, develo
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C65D00,50:2874B8,100:000000&height=130&section=footer" width="100%" alt="Footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:C65D00,50:2874B8,100:000000&amp;height=130&amp;section=footer" width="100%" alt="Footer">
 </p>
