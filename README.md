@@ -9,10 +9,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=2874B8&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Basmala;Computer+Science+Student;Front-End+Developer;I+Love+Building+Web+Experiences;Learning+Something+New+Every+Day" alt="Typing SVG">
 </p>
 
+<!-- ==================== GITHUB COUNTERS ==================== -->
+
 <p align="center">
-  <a href="https://github.com/Basmala-Amr-7">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-2874B8?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub">
-</a>
+  <img src="https://img.shields.io/github/followers/Basmala-Amr-7?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=2874B8" alt="GitHub Followers Count">
   <img src="https://komarev.com/ghpvc/?username=Basmala-Amr-7&style=for-the-badge&color=C65D00&label=PROFILE+VIEWS" alt="Profile Views">
 </p>
 
@@ -75,7 +75,7 @@
   <img src="https://img.shields.io/badge/DOM-FF8C00?style=for-the-badge" alt="DOM">
   <img src="https://img.shields.io/badge/BOM-2874B8?style=for-the-badge" alt="BOM">
   <img src="https://img.shields.io/badge/AJAX-FF8C00?style=for-the-badge" alt="AJAX">
-  <img src="https://img.shields.io/badge/JSON-2874B8?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+  <img src="https://img.shields.io/badge/JSON-2874B8?style=for-the-badge" alt="JSON">
   <img src="https://img.shields.io/badge/APIs-FF8C00?style=for-the-badge" alt="APIs">
 </p>
 
@@ -367,8 +367,6 @@ A school clinic website created as <strong>Project 13</strong> in the <strong>Cr
 A collection of websites and tools I use for learning, coding, designing, development, productivity, and exploring AI technologies.
 </p>
 
-<!-- ==================== AI TOOLS ==================== -->
-
 <h3 align="center">AI & Artificial Intelligence</h3>
 
 <p align="center">
@@ -379,7 +377,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge" alt="Claude">
   </a>
   <a href="https://gemini.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge" alt="Gemini">
   </a>
   <a href="https://chat.deepseek.com/" target="_blank">
     <img src="https://img.shields.io/badge/DeepSeek-2874B8?style=for-the-badge" alt="DeepSeek">
@@ -397,11 +395,9 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Blackbox_AI-181717?style=for-the-badge" alt="Blackbox AI">
   </a>
   <a href="https://aistudio.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio">
+    <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge" alt="Google AI Studio">
   </a>
 </p>
-
-<!-- ==================== AI DESIGN & GENERATION ==================== -->
 
 <h3 align="center">AI Design & Content Generation</h3>
 
@@ -423,8 +419,6 @@ A collection of websites and tools I use for learning, coding, designing, develo
   </a>
 </p>
 
-<!-- ==================== AI BUILDERS & NO CODE ==================== -->
-
 <h3 align="center">AI Website Builders & No-Code Platforms</h3>
 
 <p align="center">
@@ -443,12 +437,10 @@ A collection of websites and tools I use for learning, coding, designing, develo
   <a href="https://bubble.io/" target="_blank">
     <img src="https://img.shields.io/badge/Bubble-1C1C1C?style=for-the-badge" alt="Bubble">
   </a>
-  <a href="https://idx.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Firebase_Studio-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Studio">
+  <a href="https://studio.firebase.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Firebase_Studio-FFCA28?style=for-the-badge" alt="Firebase Studio">
   </a>
 </p>
-
-<!-- ==================== CODING & LEARNING ==================== -->
 
 <h3 align="center">Coding Practice & Learning</h3>
 
@@ -466,7 +458,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/MDN_Web_Docs-000000?style=for-the-badge&logo=mdnwebdocs&logoColor=white" alt="MDN">
   </a>
   <a href="https://javascript.info/" target="_blank">
-    <img src="https://img.shields.io/badge/JavaScript.info-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Info">
+    <img src="https://img.shields.io/badge/JavaScript.info-F7DF1E?style=for-the-badge" alt="JavaScript Info">
   </a>
   <a href="https://www.codingame.com/" target="_blank">
     <img src="https://img.shields.io/badge/CodinGame-F2BB13?style=for-the-badge" alt="CodinGame">
@@ -484,13 +476,13 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera">
   </a>
   <a href="https://scholar.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge" alt="Google Scholar">
   </a>
   <a href="https://thinqi.com/" target="_blank">
     <img src="https://img.shields.io/badge/Thinqi-2874B8?style=for-the-badge" alt="Thinqi">
   </a>
   <a href="https://www.nti.sci.eg/" target="_blank">
-    <img src="https://img.shields.io/badge/NTI-1565C0?style=for-the-badge" alt="National Telecommunication Institute">
+    <img src="https://img.shields.io/badge/NTI-1565C0?style=for-the-badge" alt="NTI">
   </a>
   <a href="https://myu.mans.edu.eg/" target="_blank">
     <img src="https://img.shields.io/badge/MyU_Mansoura-0F7B65?style=for-the-badge" alt="MyU Mansoura">
@@ -503,8 +495,6 @@ A collection of websites and tools I use for learning, coding, designing, develo
   </a>
 </p>
 
-<!-- ==================== WEB DEVELOPMENT ==================== -->
-
 <h3 align="center">Web Development & Online Editors</h3>
 
 <p align="center">
@@ -515,7 +505,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/StackBlitz-1269D3?style=for-the-badge" alt="StackBlitz">
   </a>
   <a href="https://jsfiddle.net/" target="_blank">
-    <img src="https://img.shields.io/badge/JSFiddle-0084FF?style=for-the-badge&logo=jsfiddle&logoColor=white" alt="JSFiddle">
+    <img src="https://img.shields.io/badge/JSFiddle-0084FF?style=for-the-badge" alt="JSFiddle">
   </a>
   <a href="https://codepen.io/" target="_blank">
     <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen">
@@ -530,7 +520,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
   </a>
   <a href="https://swagger.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger">
+    <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge" alt="Swagger">
   </a>
   <a href="https://www.dbeaver.io/" target="_blank">
     <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge" alt="DBeaver">
@@ -539,11 +529,9 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Redis_Insight-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis Insight">
   </a>
   <a href="https://www.awwwards.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Awwwards-000000?style=for-the-badge&logo=awwwards&logoColor=white" alt="Awwwards">
+    <img src="https://img.shields.io/badge/Awwwards-000000?style=for-the-badge" alt="Awwwards">
   </a>
 </p>
-
-<!-- ==================== API & TESTING ==================== -->
 
 <h3 align="center">APIs, Testing & Developer Utilities</h3>
 
@@ -565,16 +553,14 @@ A collection of websites and tools I use for learning, coding, designing, develo
   </a>
 </p>
 
-<!-- ==================== CSS & DESIGN TOOLS ==================== -->
-
 <h3 align="center">CSS Generators, Design & UI Resources</h3>
 
 <p align="center">
   <a href="https://www.cssportal.com/css-accordion-generator/" target="_blank">
-    <img src="https://img.shields.io/badge/CSS_Accordion_Generator-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Accordion Generator">
+    <img src="https://img.shields.io/badge/CSS_Accordion_Generator-1572B6?style=for-the-badge" alt="CSS Accordion Generator">
   </a>
   <a href="https://css-loaders.com/classic/" target="_blank">
-    <img src="https://img.shields.io/badge/CSS_Loaders-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Loaders">
+    <img src="https://img.shields.io/badge/CSS_Loaders-1572B6?style=for-the-badge" alt="CSS Loaders">
   </a>
   <a href="https://animista.net/" target="_blank">
     <img src="https://img.shields.io/badge/Animista-2874B8?style=for-the-badge" alt="Animista">
@@ -583,13 +569,13 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
   </a>
   <a href="https://dribbble.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble">
+    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge" alt="Dribbble">
   </a>
   <a href="https://coolors.co/" target="_blank">
     <img src="https://img.shields.io/badge/Coolors-0066FF?style=for-the-badge" alt="Coolors">
   </a>
   <a href="https://fonts.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white" alt="Google Fonts">
+    <img src="https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge" alt="Google Fonts">
   </a>
   <a href="https://lucide.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Lucide_Icons-F56565?style=for-the-badge" alt="Lucide Icons">
@@ -597,18 +583,16 @@ A collection of websites and tools I use for learning, coding, designing, develo
   <a href="https://www.svgrepo.com/" target="_blank">
     <img src="https://img.shields.io/badge/SVG_Repo-FFB13B?style=for-the-badge" alt="SVG Repo">
   </a>
-  <a href="https://www.unsplash.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&logo=unsplash&logoColor=white" alt="Unsplash">
+  <a href="https://unsplash.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Unsplash-000000?style=for-the-badge" alt="Unsplash">
   </a>
   <a href="https://www.pexels.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Pexels-05A081?style=for-the-badge&logo=pexels&logoColor=white" alt="Pexels">
+    <img src="https://img.shields.io/badge/Pexels-05A081?style=for-the-badge" alt="Pexels">
   </a>
   <a href="https://www.pinterest.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest">
+    <img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge" alt="Pinterest">
   </a>
 </p>
-
-<!-- ==================== PRESENTATION TOOLS ==================== -->
 
 <h3 align="center">Presentations & Visual Content</h3>
 
@@ -624,35 +608,31 @@ A collection of websites and tools I use for learning, coding, designing, develo
   </a>
 </p>
 
-<!-- ==================== PRODUCTIVITY ==================== -->
-
 <h3 align="center">Productivity & Communication</h3>
 
 <p align="center">
   <a href="https://drive.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive">
+    <img src="https://img.shields.io/badge/Google_Drive-4285F4?style=for-the-badge" alt="Google Drive">
   </a>
   <a href="https://mail.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge" alt="Gmail">
   </a>
   <a href="https://www.notion.so/" target="_blank">
-    <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
+    <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge" alt="Notion">
   </a>
   <a href="https://translate.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Translate-4285F4?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Google Translate">
+    <img src="https://img.shields.io/badge/Google_Translate-4285F4?style=for-the-badge" alt="Google Translate">
   </a>
   <a href="https://web.airdroid.com/" target="_blank">
     <img src="https://img.shields.io/badge/AirDroid-00C2FF?style=for-the-badge" alt="AirDroid Web">
   </a>
   <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn">
   </a>
   <a href="https://www.facebook.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge" alt="Facebook">
   </a>
 </p>
-
-<!-- ==================== RESUME & CAREER ==================== -->
 
 <h3 align="center">Career & Resume Tools</h3>
 
@@ -662,8 +642,6 @@ A collection of websites and tools I use for learning, coding, designing, develo
   </a>
 </p>
 
-<!-- ==================== TRANSCRIPTION & NOTES ==================== -->
-
 <h3 align="center">AI Notes, Transcription & Summarization</h3>
 
 <p align="center">
@@ -671,7 +649,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/Otter.ai-2874B8?style=for-the-badge" alt="Otter AI">
   </a>
   <a href="https://youtubetranscript.com/" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube_Transcript-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Transcript">
+    <img src="https://img.shields.io/badge/YouTube_Transcript-FF0000?style=for-the-badge" alt="YouTube Transcript">
   </a>
   <a href="https://notegpt.io/youtube-transcript-generator" target="_blank">
     <img src="https://img.shields.io/badge/NoteGPT-2874B8?style=for-the-badge" alt="NoteGPT">
@@ -681,26 +659,12 @@ A collection of websites and tools I use for learning, coding, designing, develo
   </a>
 </p>
 
-<!-- ==================== AUTOMATION & MONITORING ==================== -->
-
 <h3 align="center">Automation & Monitoring</h3>
 
 <p align="center">
   <a href="https://www.tinyfish.io/" target="_blank">
     <img src="https://img.shields.io/badge/TinyFish-2874B8?style=for-the-badge" alt="TinyFish">
   </a>
-</p>
-
----
-
-<!-- ==================== GITHUB ACTIVITY ==================== -->
-
-<h2 align="center">
-  <img src="https://img.shields.io/badge/GITHUB%20ACTIVITY-C65D00?style=for-the-badge" alt="GitHub Activity">
-</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Basmala-Amr-7&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats">
 </p>
 
 ---
