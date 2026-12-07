@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/Basmala-Amr-7">
-    <img src="https://img.shields.io/github/followers/Basmala-Amr-7?style=for-the-badge&label=Followers&color=2874B8" alt="GitHub Followers">
-  </a>
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-2874B8?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub">
+</a>
   <img src="https://komarev.com/ghpvc/?username=Basmala-Amr-7&style=for-the-badge&color=C65D00&label=PROFILE+VIEWS" alt="Profile Views">
 </p>
 
