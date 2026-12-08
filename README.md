@@ -12,8 +12,8 @@
 <!-- ==================== GITHUB COUNTERS ==================== -->
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Basmala-Amr-7?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=2874B8" alt="GitHub Followers Count">
-  <img src="https://komarev.com/ghpvc/?username=Basmala-Amr-7&style=for-the-badge&color=C65D00&label=PROFILE+VIEWS" alt="Profile Views">
+  <img src="https://img.shields.io/github/followers/Basmala-Amr-7?label=Followers&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;color=2874B8&amp;v=2" alt="GitHub Followers">
+  <img src="https://komarev.com/ghpvc/?username=Basmala-Amr-7&amp;style=for-the-badge&amp;color=C65D00&amp;label=PROFILE+VIEWS" alt="Profile Views">
 </p>
 
 ---
@@ -125,7 +125,7 @@ An interactive mathematical solver for linear systems of equations, developed as
 
 <p align="center">
   <a href="https://basmala-amr-7.github.io/Gaussian-Gauss-Jordan/">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Gaussian-Gauss-Jordan">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -152,7 +152,7 @@ An interactive recipe website featuring food categories, login functionality, an
 
 <p align="center">
   <a href="https://sweet-savory-beverages.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Sweet-Savory-Beverages">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -180,7 +180,7 @@ A responsive travel website focusing on page structure, image layouts, sidebars,
 
 <p align="center">
   <a href="https://share-your-travels.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Share-Your-Travels">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -206,7 +206,7 @@ A personal profile website introducing my background, interests, and journey as 
 
 <p align="center">
   <a href="https://bamala-amr-elsayed.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/About-Me">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -235,7 +235,7 @@ A responsive currency converter featuring currency selection, JavaScript functio
 
 <p align="center">
   <a href="https://currency-converter-eosin-eight-24.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Currency-Converter">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -261,7 +261,7 @@ A responsive landing page recreated from a modern design challenge, focusing on 
 
 <p align="center">
   <a href="https://clipboard-landing-page-nine-ebon.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Clipboard-Landing-Page">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -289,7 +289,7 @@ A landing page created during my Front-End Development training at <strong>Creat
 
 <p align="center">
   <a href="https://tasksession8.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/task_session_8">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -315,7 +315,7 @@ A hospital landing page inspired by 57357 Children's Cancer Hospital, created as
 
 <p align="center">
   <a href="https://57357-hospital-landing-page.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/57357-Hospital-Landing-Page">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -343,7 +343,7 @@ A school clinic website created as <strong>Project 13</strong> in the <strong>Cr
 
 <p align="center">
   <a href="https://madrasty-school-clinic.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-2874B8?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=2" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Madrasty-School-Clinic">
     <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
@@ -736,7 +736,7 @@ A collection of websites and tools I use for learning, coding, designing, develo
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://www.facebook.com/profile.php?id=61572581675253" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook" alt="Facebook">
   </a>
   <a href="https://wa.me/201093086850" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
