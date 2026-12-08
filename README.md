@@ -12,11 +12,8 @@
 <!-- ==================== GITHUB COUNTERS ==================== -->
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Basmala-Amr-7?style=for-the-badge&amp;label=Followers&amp;logo=github&amp;logoColor=white&amp;color=2874B8;" alt="GitHub Followers">
   <img src="https://komarev.com/ghpvc/?username=Basmala-Amr-7&amp;style=for-the-badge&amp;color=C65D00&amp;label=PROFILE+VIEWS" alt="Profile Views">
 </p>
-
----
 
 <!-- ==================== ABOUT ME ==================== -->
 
