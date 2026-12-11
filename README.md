@@ -341,7 +341,7 @@ A responsive school clinic website designed to present healthcare services, medi
 </p>
 
 <p align="center">
-  <a href="https://madrasty-school-clinic.vercel.app/">
+  <a href="https://madrasty-school-clinic-eta.vercel.app">
     <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&logo=vercel&logoColor=white&v=3" alt="Live Demo">
   </a>
   <a href="https://github.com/Basmala-Amr-7/Madrasty-School-Clinic">
