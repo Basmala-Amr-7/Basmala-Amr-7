@@ -367,7 +367,7 @@ A personal portfolio website showcasing my background, skills, projects, and jou
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
   <img src="https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white" alt="Font Awesome">
-  <img src="https://img.shields.io/badge/Material%20Design%20for%20Bootstrap-1266F1?style=flat-square&logo=bootstrap&logoColor=white" alt="MDBootstrap">
+  <img src="https://img.shields.io/badge/MDBootstrap-1266F1?style=flat-square&logo=mdbootstrap&logoColor=white" alt="MDBootstrap">
 </p>
 
 <p align="center">
