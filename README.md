@@ -95,6 +95,7 @@
 
 ---
 
+
 <!-- ==================== PROJECTS ==================== -->
 
 <h2 align="center">
@@ -351,11 +352,37 @@ A responsive school clinic website designed to present healthcare services, medi
 
 </td>
 
+<td width="50%" valign="top" align="center">
+
+<h3 align="center">Task Session 18 – Personal Portfolio</h3>
+
+<p align="center">
+A personal portfolio website showcasing my background, skills, projects, and journey as a Front-End Developer. It features a clean layout, responsive design, and organized sections to present my work and experience.
+</p>
+
+<p align="center"><strong>Technologies</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+</p>
+
+<p align="center">
+  <a href="https://personal-portfolio-three-psi-81.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=3" alt="Live Demo">
+  </a>
+  <a href="https://github.com/Basmala-Amr-7/Personal-Portfolio/">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
+  </a>
+</p>
+
+</td>
+
 </tr>
 
 </table>
 
----
 
 
 <!-- ==================== TOOLS & RESOURCES ==================== -->
