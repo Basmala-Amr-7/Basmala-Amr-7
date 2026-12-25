@@ -96,6 +96,7 @@
 ---
 
 
+
 <!-- ==================== PROJECTS ==================== -->
 
 <h2 align="center">
@@ -324,34 +325,6 @@ A hospital landing page inspired by 57357 Children's Cancer Hospital, created as
 </tr>
 
 <tr>
-
-<td width="50%" valign="top" align="center">
-
-<h3 align="center">Task 15 – Madrasty School Clinic</h3>
-
-<p align="center">
-A responsive school clinic website designed to present healthcare services, medical support, and health awareness information for students. It features dedicated sections for clinic services, first aid, health education, dental health, student insurance, and doctors, with a clean layout and responsive design.
-</p>
-
-<p align="center"><strong>Technologies</strong></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
-</p>
-
-<p align="center">
-  <a href="https://madrasty-school-clinic-eta.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&logo=vercel&logoColor=white&v=3" alt="Live Demo">
-  </a>
-  <a href="https://github.com/Basmala-Amr-7/Madrasty-School-Clinic">
-    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo">
-  </a>
-</p>
-
-</td>
-
 <td width="50%" valign="top" align="center">
 
 <h3 align="center">Task Session 18 – Personal Portfolio</h3>
@@ -363,11 +336,11 @@ A personal portfolio website showcasing my background, skills, projects, and jou
 <p align="center"><strong>Technologies</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white" alt="Font Awesome">
-  <img src="https://img.shields.io/badge/MDBootstrap-1266F1?style=flat-square&logo=mdbootstrap&logoColor=white" alt="MDBootstrap">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&amp;logo=fontawesome&amp;logoColor=white" alt="Font Awesome">
+  <img src="https://img.shields.io/badge/MDBootstrap-1266F1?style=flat-square&amp;logo=mdbootstrap&amp;logoColor=white" alt="MDBootstrap">
 </p>
 
 <p align="center">
@@ -381,6 +354,33 @@ A personal portfolio website showcasing my background, skills, projects, and jou
 
 </td>
 
+<td width="50%" valign="top" align="center">
+
+<h3 align="center">Task Session 20 – Madrasty School Clinic</h3>
+
+<p align="center">
+A responsive school clinic website developed as part of the <strong>Creativa Front-End Development Program</strong>. It showcases school healthcare services, including first aid, health education, dental health, student insurance, and doctors, with a clean and modern responsive layout.
+</p>
+
+<p align="center"><strong>Technologies</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Flowbite-1C64F2?style=flat-square&amp;logo=flowbite&amp;logoColor=white" alt="Flowbite">
+</p>
+
+<p align="center">
+  <a href="https://madrasty-school-clinic-weld.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE-DEMO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;v=3" alt="Live Demo">
+  </a>
+  <a href="https://github.com/Basmala-Amr-7/Madrasty-School-Clinic-">
+    <img src="https://img.shields.io/badge/GITHUB%20REPO-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo">
+  </a>
+</p>
+
+</td>
 </tr>
 
 </table>
