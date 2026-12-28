@@ -50,34 +50,48 @@
 
 <!-- ==================== MY PERSONAL PORTFOLIO ==================== -->
 
-<h2 align="center">
-  <img src="https://img.shields.io/badge/MY%20PERSONAL%20PORTFOLIO-C65D00?style=for-the-badge" alt="My Personal Portfolio">
-</h2>
+<h2 align="center"> My Personal Portfolio</h2>
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
-  <td width="100%" valign="top" align="center">
-    <h3 align="center">Basmala Amr – Personal Portfolio</h3>
-    <p align="center">
-      My personal portfolio showcasing my skills, projects, training experiences, and journey as a Front-End Developer.
-    </p>
-    <p align="center"><strong>Technologies</strong></p>
-    <p align="center">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
-    </p>
-    <p align="center">
-      <a href="https://basmala-amr-personal-portfolio.vercel.app">
-        <img src="https://img.shields.io/badge/LIVE-PORTFOLIO-2874B8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live Portfolio">
-      </a>
-      <a href="https://github.com/Basmala-Amr-7/Basmala-Amr-Personal-Portfolio">
-        <img src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repository">
-      </a>
-    </p>
+  <td align="center">
+
+    <table width="85%" align="center">
+      <tr>
+        <td align="center">
+
+          <h3>Basmala Amr – Personal Portfolio</h3>
+
+          <p>
+            My personal portfolio showcasing my skills, projects, training experiences, and journey as a Front-End Developer.
+          </p>
+
+          <p><strong>Technologies</strong></p>
+
+          <p>
+            <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+            <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+            <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+          </p>
+
+          <p>
+            <a href="https://basmala-amr-personal-portfolio.vercel.app">
+              <img src="https://img.shields.io/badge/LIVE-PORTFOLIO-2874B8?style=for-the-badge&logo=vercel&logoColor=white">
+            </a>
+            <a href="https://github.com/Basmala-Amr-7/Basmala-Amr-Personal-Portfolio">
+              <img src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+            </a>
+          </p>
+
+        </td>
+      </tr>
+    </table>
+
   </td>
 </tr>
 </table>
+
+<hr>
 
 ---
 
