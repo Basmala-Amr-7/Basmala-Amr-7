@@ -51,29 +51,22 @@
 <!-- ==================== MY PERSONAL PORTFOLIO ==================== -->
 
 <h2 align="center"> My Personal Portfolio</h2>
-
 <table width="100%" align="center">
 <tr>
   <td align="center">
-
     <table width="85%" align="center">
       <tr>
         <td align="center">
-
           <h3>Basmala Amr – Personal Portfolio</h3>
-
           <p>
             My personal portfolio showcasing my skills, projects, training experiences, and journey as a Front-End Developer.
           </p>
-
           <p><strong>Technologies</strong></p>
-
           <p>
             <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
             <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
             <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
           </p>
-
           <p>
             <a href="https://basmala-amr-personal-portfolio.vercel.app">
               <img src="https://img.shields.io/badge/LIVE-PORTFOLIO-2874B8?style=for-the-badge&logo=vercel&logoColor=white">
@@ -82,15 +75,12 @@
               <img src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
             </a>
           </p>
-
         </td>
       </tr>
     </table>
-
   </td>
 </tr>
 </table>
-
 <hr>
 
 ---
